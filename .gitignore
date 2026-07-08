@@ -1,0 +1,27 @@
+# Build outputs
+rk3506_terminal
+*_test
+*.o
+*.a
+*.so
+
+# Release archives
+dist/
+*.tar.gz
+*.zip
+
+# Runtime logs and local config
+*.log
+config.txt
+events.log
+
+# Editor and system files
+.DS_Store
+*~
+*.swp
+.vscode/
+.idea/
+
+# Local toolchains or temporary SDK extracts
+rk3506_toolchain/
+3506-toolchain/
