@@ -123,6 +123,8 @@ P14-33 -> DQ
 .
 ├── Makefile
 ├── README.md
+├── docs                        # 技术文档
+├── media                       # 演示视频
 ├── scripts
 │   ├── deploy.sh
 │   └── package.sh
@@ -346,3 +348,13 @@ make ds18b20_test
 scp ds18b20_test root@192.168.66.3:/tmp/
 ssh root@192.168.66.3 'chmod +x /tmp/ds18b20_test && /tmp/ds18b20_test /dev/gpiochip1 0'
 ```
+
+## 演示视频
+
+百度网盘：https://pan.baidu.com/s/1vZ-lrMg2C2wFyYgRmKEnDg?pwd=1234
+
+提取码：1234
+
+## 技术文档
+
+详见 `docs/` 目录。
