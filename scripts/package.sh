@@ -15,6 +15,6 @@ tar \
   --exclude="*.o" \
   --exclude="$PROJECT" \
   -czf "$PACKAGE" \
-  README.md Makefile src tools scripts ${EXTRA_DIRS:-}
+  README.md LICENSE Makefile src tools scripts ${EXTRA_DIRS:-}
 
 echo "$PACKAGE"
